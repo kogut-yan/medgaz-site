@@ -1,0 +1,35 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;color:#0f172a;background:#f6f8fb;line-height:1.5}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+.flex{display:flex}.between{justify-content:space-between}.center{align-items:center}
+.topbar{background:#0ea5e9;color:#fff;padding:12px 0;box-shadow:0 2px 8px rgba(2,6,23,.15)}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:44px;height:44px}
+.title{font-weight:700;letter-spacing:.2px}
+.subtitle{opacity:.9;font-size:14px}
+.contacts{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.contacts a{color:#fff;text-decoration:none;font-weight:600}
+.contacts .cta{background:#0369a1;padding:8px 14px;border-radius:10px}
+.hero{background:linear-gradient(135deg,#e0f2fe,#f0f9ff);padding:56px 0;border-bottom:1px solid #e2e8f0}
+.hero h1{margin:0 0 8px;font-size:28px;color:#0f172a}
+.hero p{max-width:780px;color:#334155}
+.hero-actions{margin-top:16px;display:flex;gap:12px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+.btn.primary{background:#0ea5e9;color:#fff}
+.btn.ghost{background:#fff;color:#0ea5e9;border:1px solid #bae6fd}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px;box-shadow:0 4px 14px rgba(2,6,23,.04)}
+.card h3{margin:0 0 6px;color:#0f172a}
+.card p{margin:0;color:#475569}
+.benefits{margin:24px 0}
+.benefits h2{margin:0 0 8px}
+.benefit-list{margin:0;padding-left:18px;color:#334155}
+.contacts-block{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px;margin:28px 0}
+.contacts-block h2{margin:0 0 8px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.contact-label{font-size:13px;color:#64748b}
+.contact-value{font-weight:700;color:#0ea5e9;text-decoration:none}
+.foot-note{font-size:13px;color:#64748b}
+.footer{background:#0b2740;color:#e2e8f0;padding:18px 0;margin-top:24px}
+.footer a{color:#93c5fd}
+.small{font-size:13px;color:#9ca3af}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.contact-row{grid-template-columns:1fr}.contacts{display:none}.hero h1{font-size:22px}}
